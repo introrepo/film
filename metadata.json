@@ -1,0 +1,5 @@
+{
+  "name": "StreamGen AI",
+  "description": "An AI-powered movie discovery and streaming interface powered by Gemini and VidSrc.",
+  "requestFramePermissions": []
+}
